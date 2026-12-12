@@ -34,8 +34,8 @@ importers:
         specifier: 9.28.0
         version: 9.28.0
       '@types/node':
-        specifier: 22.15.29
-        version: 22.15.29
+        specifier: 22.20.7
+        version: 22.20.7
       '@types/react':
         specifier: 19.1.6
         version: 19.1.6
@@ -44,7 +44,7 @@ importers:
         version: 19.1.5(@types/react@19.1.6)
       '@vitejs/plugin-react':
         specifier: 4.5.0
-        version: 4.5.0(supports-color@7.2.0)(vite@6.3.5(@types/node@22.15.29))
+        version: 4.5.0(supports-color@7.2.0)(vite@6.3.5(@types/node@22.20.7))
       eslint:
         specifier: 9.28.0
         version: 9.28.0(supports-color@7.2.0)
@@ -65,10 +65,10 @@ importers:
         version: 8.33.1(eslint@9.28.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.8.3)
       vite:
         specifier: 6.3.5
-        version: 6.3.5(@types/node@22.15.29)
+        version: 6.3.5(@types/node@22.20.7)
       vite-plugin-glsl:
         specifier: 1.4.2
-        version: 1.4.2(rollup@4.53.3)(vite@6.3.5(@types/node@22.15.29))
+        version: 1.4.2(rollup@4.53.3)(vite@6.3.5(@types/node@22.20.7))
 
 packages:
 
@@ -594,8 +594,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/node@22.15.29':
-    resolution: {integrity: sha512-LNdjOkUDlU1RZb8e1kOIUpN1qQUlzGkEtbVNo53vbrwDg5om6oduhm4SiUaPW5ASTXhAiP0jInWG8Qx9fVlOeQ==}
+  '@types/node@22.20.7':
+    resolution: {integrity: sha512-F/Mcc4pD3YwXQCG50hb8BjB5RmrOere6hge7n2XHf0V8tpkZOVEjwYv9Ql7n0MpMn8Bv7+q12P9w6UHsBm0Sfw==}
 
   '@types/offscreencanvas@2019.7.3':
     resolution: {integrity: sha512-ieXiYmgSRXUDeOntE1InxjWyvEelZGP63M+cGuquuRLuIKKT1osnkXjxev9B7d1nXSug5vpunx+gNlbVxMlC9A==}
@@ -1883,7 +1883,7 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/node@22.15.29':
+  '@types/node@22.20.7':
     dependencies:
       undici-types: 6.21.0
 
@@ -2014,7 +2014,7 @@ snapshots:
       '@use-gesture/core': 10.3.1
       react: 19.2.1
 
-  '@vitejs/plugin-react@4.5.0(supports-color@7.2.0)(vite@6.3.5(@types/node@22.15.29))':
+  '@vitejs/plugin-react@4.5.0(supports-color@7.2.0)(vite@6.3.5(@types/node@22.20.7))':
     dependencies:
       '@babel/core': 7.28.5(supports-color@7.2.0)
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.28.5(supports-color@7.2.0))
@@ -2022,7 +2022,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.9
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 6.3.5(@types/node@22.15.29)
+      vite: 6.3.5(@types/node@22.20.7)
     transitivePeerDependencies:
       - supports-color
 
@@ -2643,14 +2643,14 @@ snapshots:
 
   utility-types@3.11.0: {}
 
-  vite-plugin-glsl@1.4.2(rollup@4.53.3)(vite@6.3.5(@types/node@22.15.29)):
+  vite-plugin-glsl@1.4.2(rollup@4.53.3)(vite@6.3.5(@types/node@22.20.7)):
     dependencies:
       '@rollup/pluginutils': 5.3.0(rollup@4.53.3)
-      vite: 6.3.5(@types/node@22.15.29)
+      vite: 6.3.5(@types/node@22.20.7)
     transitivePeerDependencies:
       - rollup
 
-  vite@6.3.5(@types/node@22.15.29):
+  vite@6.3.5(@types/node@22.20.7):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.3)
@@ -2659,7 +2659,7 @@ snapshots:
       rollup: 4.53.3
       tinyglobby: 0.2.15
     optionalDependencies:
-      '@types/node': 22.15.29
+      '@types/node': 22.20.7
       fsevents: 2.3.3
 
   webgl-constants@1.1.1: {}
