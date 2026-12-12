@@ -36,11 +36,9 @@ type GLTFResult = GLTF & {
   };
 };
 
-export function XboxEliteWirelessControllerSeries2(
-  props: JSX.IntrinsicElements["group"]
-) {
+export function XboxEliteWirelessControllerSeries2(props: JSX.IntrinsicElements["group"]) {
   const { nodes, materials } = useGLTF(
-    "/models/XboxEliteWirelessControllerSeries2.glb"
+    "/models/XboxEliteWirelessControllerSeries2.glb",
   ) as unknown as GLTFResult;
   return (
     <group {...props} dispose={null}>
