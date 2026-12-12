@@ -1,7 +1,7 @@
 import react from "@vitejs/plugin-react";
 import path from "path";
-import { defineConfig } from "vite";
 import glsl from "vite-plugin-glsl";
+import { defineConfig, lazyPlugins } from "vite-plus";
 
 /**
  * optional: import package.json to get the name of the package
@@ -14,28 +14,26 @@ import glsl from "vite-plugin-glsl";
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [
+  staged: {
+    "*": "vp check --fix",
+  },
+  fmt: {},
+  lint: {
+    jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
+    rules: { "vite-plus/prefer-vite-plus-imports": "error" },
+    options: { typeAware: true, typeCheck: true },
+  },
+  plugins: lazyPlugins(() => [
     react(),
     glsl({
       include: ["**/*.glsl", "**/*.wgsl", "**/*.vert", "**/*.frag"],
       defaultExtension: "glsl",
       watch: true,
     }),
-  ],
+  ]),
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
     },
   },
-  /*   optimizeDeps: {
-    exclude: ["@playwright/test"],
-  },
-  test: {
-    browser: {
-      enabled: true,
-      provider: "playwright",
-      headless: true,
-      instances: [{ browser: "chromium" }],
-    },
-  }, */
 });

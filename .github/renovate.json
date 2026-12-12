@@ -1,4 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>hellstackdev/renovate-config"]
+  "extends": ["github>hellstackdev/renovate-config", "group:vitePlus"]
 }

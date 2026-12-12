@@ -18,13 +18,7 @@ Test:
 Documentation:
   - changed-files:
       - any-glob-to-any-file:
-          [
-            "docs/**/*",
-            "doc/**/*",
-            ".docs/**/*",
-            ".doc/**/*",
-            ".documentation/**/*",
-          ]
+          ["docs/**/*", "doc/**/*", ".docs/**/*", ".doc/**/*", ".documentation/**/*"]
 
 Configuration:
   - changed-files:
