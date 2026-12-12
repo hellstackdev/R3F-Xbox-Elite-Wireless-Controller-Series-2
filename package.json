@@ -42,7 +42,7 @@
     "globals": "16.2.0",
     "typescript": "~7.0.2",
     "vite": "catalog:",
-    "vite-plugin-glsl": "1.4.2",
+    "vite-plugin-glsl": "1.6.4",
     "vite-plus": "catalog:"
   },
   "devEngines": {
